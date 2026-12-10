@@ -167,7 +167,7 @@ End-to-end business-intelligence dashboard with ETL pipelines, interactive analy
 |---|---|---|
 | [ATS Resume Optimizer](https://github.com/devhonne/ats-resume-optimizer) | Offline ATS scoring, honest score-raising suggestions and AI-assisted resume tailoring | Python · React · FastAPI · Docker |
 | [Campus Event Management System](https://github.com/devhonne/campus-event-management-system) | MERN-stack foundation for discovering and managing campus events | MongoDB · Express · React · Node.js |
-| [Portfolio](https://devhonne.github.io/Honne-Devisree/) | My personal portfolio site | HTML |
+| [Portfolio · honne.in](https://honne.in) | My personal portfolio site, with a cursor-tracking avatar, liquid-glass UI and light/dark themes | React · Vite · Tailwind CSS |
 
 </details>
 
@@ -227,9 +227,10 @@ End-to-end business-intelligence dashboard with ETL pipelines, interactive analy
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-devisreehonne%40gmail.com-d4af37?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1533)](mailto:devisreehonne@gmail.com)
+[![Email](https://img.shields.io/badge/Email-dev%40honne.in-d4af37?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0b1533)](mailto:dev@honne.in)
+[![Gmail](https://img.shields.io/badge/Gmail-devisreehonne%40gmail.com-6f9de0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1533)](mailto:devisreehonne@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devisreehonne-6f9de0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1533)](https://www.linkedin.com/in/devisreehonne)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20the%20castle-d4af37?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0b1533)](https://devhonne.github.io/Honne-Devisree/)
+[![Website](https://img.shields.io/badge/Website-honne.in-d4af37?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b1533)](https://honne.in)
 [![GitHub](https://img.shields.io/badge/GitHub-devhonne-6f9de0?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1533)](https://github.com/devhonne)
 
 <br/><br/>
