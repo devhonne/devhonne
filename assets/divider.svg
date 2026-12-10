@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 40" width="800" height="40" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="lineL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f9de0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#d4af37"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#6f9de0" stop-opacity="0"/>
+    </linearGradient>
+    <path id="spark" d="M0,-12 C1.5,-3 3,-1.5 12,0 C3,1.5 1.5,3 0,12 C-1.5,3 -3,1.5 -12,0 C-3,-1.5 -1.5,-3 0,-12 Z"/>
+  </defs>
+  <rect x="80" y="19" width="290" height="2" rx="1" fill="url(#lineL)"/>
+  <rect x="430" y="19" width="290" height="2" rx="1" fill="url(#lineR)"/>
+  <circle cx="378" cy="20" r="2.5" fill="#6f9de0"/>
+  <circle cx="422" cy="20" r="2.5" fill="#6f9de0"/>
+  <circle cx="392" cy="20" r="1.5" fill="#d4af37"/>
+  <circle cx="408" cy="20" r="1.5" fill="#d4af37"/>
+  <g transform="translate(400,20)">
+    <use href="#spark" fill="#d4af37">
+      <animateTransform attributeName="transform" type="rotate" values="0;90" dur="6s" repeatCount="indefinite"/>
+    </use>
+    <circle r="2.2" fill="#fff8dc"/>
+  </g>
+</svg>
